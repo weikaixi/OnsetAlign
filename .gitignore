@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+weights/
+reference.json
+*.npy
+*.npz
+*.csv
+*.pdf
+*.png
+plots/data/
+plots/paper/
+.ruff_cache/
